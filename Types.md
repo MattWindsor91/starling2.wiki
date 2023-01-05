@@ -1,4 +1,4 @@
-The PVC type system is a static, strong refinement type system based on 
+The PVC type system is a static, strong refinement type system based loosely on that of Pascal.
 
 # Primitive types
 
